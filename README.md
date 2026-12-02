@@ -1,20 +1,15 @@
-## Hi there, I'm Marcin 👋🏼
+## Hi, I'm Marcin
 
-[![Linkedin Badge](https://img.shields.io/badge/-Marcin%20Maslanka-0072b1?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/maslankamarcin/ "Connect on LinkedIn")
+I'm a Senior AI Product Engineer. I build LLM features and agent workflows into real products.
 
-I am a JavaScript Fullstack Developer with years of experience. 
-Happy to be a part of JS environment! Always eager to learn new thigs.
+I've built for the web since 2015, mostly with React and TypeScript, mostly remotely for US startups. From 2022 to 2026 I worked at Common on common.xyz and on Waku, a smaller AI product from the same founder.
 
-**Languages and Tools:**  
+In November 2026 I completed MEGA.dev, a four-week cohort on agentic engineering.
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redux/redux.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png"></code>  
+**Now building:** Fan Desk, an agent that answers festival fans' questions from the festival's own policies, with citations.
 
+**Side projects:** Fotelik, a RAG app on pgvector, and 4cast, now ravely.club.
 
+**Stack:** TypeScript, React, Node.js, PostgreSQL with pgvector, Anthropic and OpenAI APIs.
 
-
+**Contact:** [LinkedIn](https://www.linkedin.com/in/maslankamarcin/)
