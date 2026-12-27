@@ -12,4 +12,6 @@ In November 2026 I completed MEGA.dev, a four-week cohort on agentic engineering
 
 **Stack:** TypeScript, React, Next.js, Node.js, PostgreSQL with pgvector, OpenAI and OpenRouter APIs, AI SDK.
 
+**Portfolio:** [masvel.io](https://masvel.io)
+
 **Contact:** [LinkedIn](https://www.linkedin.com/in/maslankamarcin/)
